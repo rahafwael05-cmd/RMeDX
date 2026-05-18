@@ -1,0 +1,25 @@
+﻿@model HospitalMiniProject.Models.PatientNurse
+
+<h2>Edit Assignment</h2>
+
+<form method="post">
+
+    <input type="hidden" name="PatientNurseId" value="@Model.PatientNurseId" />
+
+    <label>Patient ID</label><br />
+    <input type="number" name="PatientId" value="@Model.PatientId" />
+
+    <br /><br />
+
+    <label>Nurse ID</label><br />
+    <input type="number" name="NurseId" value="@Model.NurseId" />
+
+    <br /><br />
+
+    <label>Primary</label>
+    <input type="checkbox" name="IsPrimary" value="true" />
+
+    <br /><br />
+
+    <button type="submit">Update</button>
+</form>

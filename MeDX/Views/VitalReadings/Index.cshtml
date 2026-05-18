@@ -1,0 +1,35 @@
+﻿@model IEnumerable<HospitalMiniProject.Models.VitalReading>
+
+<h2>Vital Readings</h2>
+
+<a href="/VitalReadings/Create">➕ Add</a>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Patient</th>
+        <th>Nurse</th>
+        <th>Type</th>
+        <th>Value</th>
+        <th>Unit</th>
+        <th>Date</th>
+        <th>Actions</th>
+    </tr>
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.VitalReadingId</td>
+        <td>@item.PatientId</td>
+        <td>@item.RecordedByNurseId</td>
+        <td>@item.ReadingType</td>
+        <td>@item.ReadingValue</td>
+        <td>@item.Unit</td>
+        <td>@item.RecordedAt</td>
+        <td>
+            <a href="/VitalReadings/Edit/@item.VitalReadingId">Edit</a> |
+            <a href="/VitalReadings/Delete/@item.VitalReadingId">Delete</a>
+        </td>
+    </tr>
+}
+</table>

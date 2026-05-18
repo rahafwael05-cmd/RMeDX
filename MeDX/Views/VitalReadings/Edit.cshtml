@@ -1,0 +1,16 @@
+﻿@model HospitalMiniProject.Models.VitalReading
+
+<h2>Edit Vital Reading</h2>
+
+<form method="post">
+
+    <input type="hidden" name="VitalReadingId" value="@Model.VitalReadingId" />
+
+    <input type="number" name="PatientId" value="@Model.PatientId" />
+    <input type="number" name="RecordedByNurseId" value="@Model.RecordedByNurseId" />
+    <input type="text" name="ReadingType" value="@Model.ReadingType" />
+    <input type="text" name="ReadingValue" value="@Model.ReadingValue" />
+    <input type="text" name="Unit" value="@Model.Unit" />
+
+    <button type="submit">Update</button>
+</form>

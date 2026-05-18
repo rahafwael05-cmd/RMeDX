@@ -1,0 +1,13 @@
+﻿@model HospitalMiniProject.Models.Nurses
+
+<h2>Edit Nurse</h2>
+
+<form method="post">
+    <input type="hidden" name="NurseId" value="@Model.NurseId" />
+
+    <label>License Number</label><br />
+    <input type="text" name="LicenseNumber" value="@Model.LicenseNumber" />
+
+    <br /><br />
+    <button type="submit">Update</button>
+</form>

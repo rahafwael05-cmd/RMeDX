@@ -1,0 +1,29 @@
+﻿@model IEnumerable<HospitalMiniProject.Models.PatientNurse>
+
+<h2>Patient Nurses</h2>
+
+<a href="/PatientNurses/Create">➕ Assign Nurse</a>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nurse ID</th>
+        <th>Assigned At</th>
+        <th>Primary</th>
+        <th>Actions</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.PatientNurseId</td>
+            <td>@item.NurseId</td>
+            <td>@item.AssignedAt</td>
+            <td>@item.IsPrimary</td>
+            <td>
+                <a href="/PatientNurses/Edit/@item.PatientNurseId">Edit</a> |
+                <a href="/PatientNurses/Delete/@item.PatientNurseId">Delete</a>
+            </td>
+        </tr>
+    }
+</table>
